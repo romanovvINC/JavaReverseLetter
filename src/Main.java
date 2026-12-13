@@ -6,6 +6,7 @@ public class Main {
         System.out.println(reverseLetter(str1)); //t@eb eht av$J!123
         System.out.println(reverseLetter(str2)); //1txetelpm@@@asl!!!!_olhgfedcba
         System.out.println(reverseLetter(str3)); //4teBehTng4l1uKyerd$n!
+        
     }
     public static String reverseLetter(String str) {
         char[] chars = str.toCharArray();

@@ -4,6 +4,13 @@ out/
 !**/src/test/**/out/
 .kotlin
 
+# IDEA config files
+.idea/
+
+# iml files
+
+JavaReverseLetter.iml
+
 ### Eclipse ###
 .apt_generated
 .classpath

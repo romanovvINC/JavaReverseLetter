@@ -6,6 +6,7 @@ out/
 
 # IDEA config files
 .idea/
+/target
 
 # iml files
 
